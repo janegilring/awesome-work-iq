@@ -82,6 +82,7 @@ Using Work IQ requires a Microsoft 365 tenant where it has been enabled, includi
 
 - [Work IQ in the Microsoft IQ Series](https://github.com/microsoft/iq-series/tree/main/Work-IQ) - Video episodes with step-by-step cookbooks covering Work IQ architecture, A2A, and MCP tooling with GitHub Copilot CLI.
 - [Copilot Developer Camp: Work IQ](https://microsoft.github.io/copilot-camp/pages/work-iq/) - Hands-on labs for setup and the CLI, A2A, MCP, and REST.
+- [Interactive Demo for Copilot Extensibility Products](https://interactivedemo.microsoft.com/) - Browser-based explorer for the Work IQ MCP tools, A2A, and REST API. Inspect tool schemas and sample requests and responses in Demo mode, or sign in to make live calls.
 - [Starter Pack for Work IQ](https://github.com/microsoft/Work-IQ-Starter-Pack) - PowerShell scripts that load fictitious users, Teams, SharePoint, email, and Dynamics 365 data into a demo or developer tenant, plus labs that use the data. Not for production tenants.
 
 ## Developer tools
