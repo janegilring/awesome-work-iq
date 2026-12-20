@@ -44,6 +44,7 @@ Using Work IQ requires a Microsoft 365 tenant where it has been enabled, includi
 
 - [A2A overview](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/a2a/overview) - Use the Agent-to-Agent protocol so your agents can communicate and collaborate with Work IQ.
 - [A2A quickstart](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/a2a/quickstart) - Test your tenant configuration over A2A.
+- [Handle authentication and input requests in A2A](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/a2a/handle-task-interactions) - Resume paused A2A tasks that need sign-in, confirmation, or more input.
 - [REST API overview](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/rest/overview) - Start and continue Microsoft 365 Copilot conversations programmatically.
 - [Use Copilot connectors with Work IQ APIs](https://learn.microsoft.com/microsoft-365/copilot/connectors/connectors-in-work-iq-apis) - How content from Copilot connectors is exposed through MCP, A2A, and REST.
 
@@ -56,9 +57,16 @@ Using Work IQ requires a Microsoft 365 tenant where it has been enabled, includi
 - [Work IQ Listen](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/listen) *(preview)* - Subscribe to workplace events and receive notifications.
 - [Real-time transcripts](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/real-time-transcripts) *(preview)* - Stream the transcript of a live Teams meeting or call through the Work IQ MCP server.
 
+### Business applications
+
+- [Business Applications in Work IQ](https://learn.microsoft.com/power-apps/maker/data-platform/business-applications-work-iq) - Bring Dynamics 365 and Power Apps data to Copilot and agents alongside Microsoft 365 context.
+- [Business Applications in Work IQ administration](https://learn.microsoft.com/power-platform/admin/business-applications-work-iq/) - Access control, governance, and cost management for admins.
+- [Dynamics 365 ERP in Work IQ](https://learn.microsoft.com/dynamics365/fin-ops-core/dev-itpro/copilot/erp-in-work-iq) *(preview)* - Bring finance and operations data, business logic, and business skills to Copilot and agents, and how to enable it.
+
 ### Work IQ in AI assistants and agent platforms
 
 - [Microsoft Foundry](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/mcp/quickstart/foundry) - Create a Work IQ connection in a Foundry project and add its tools to a Foundry agent.
+- [Foundry Agent Service](https://learn.microsoft.com/azure/foundry/agents/how-to/tools/work-iq) *(preview)* - Connect Foundry agents to Work IQ, with examples for Python, C#, JavaScript, Java, and REST.
 - [Microsoft Copilot Studio](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/add-work-iq) *(preview)* - Connect Work IQ to an agent and choose which workloads it can use.
 - [Claude](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/claude) - Register a Microsoft Entra app with delegated Work IQ permissions and connect Claude to the Work IQ MCP server.
 - [ChatGPT](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/chatgpt-plugin) - Install Work IQ in ChatGPT, grant admin consent, and configure billing.
@@ -109,17 +117,39 @@ Using Work IQ requires a Microsoft 365 tenant where it has been enabled, includi
 - [Work IQ API permissions reference](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/permissions) - The delegated permissions apps can request, including `WorkIQAgent.Ask`, `WorkIQ.Read`, and `WorkIQ.Act`.
 - [Policy governance for Work IQ MCP](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/mcp/policy-governance-mcp) - How the Work IQ policy layer controls MCP tool access.
 - [Tenant administrator enablement guide](https://github.com/microsoft/work-iq/blob/main/ADMIN-INSTRUCTIONS.md) - Granting admin consent for the Work IQ CLI and MCP server.
+- [MCP server options in Agent 365](https://learn.microsoft.com/microsoft-agent-365/tooling-servers-overview) - Compares Work IQ MCP with Microsoft-hosted workload-specific and custom MCP servers available to agents.
 
 ## Blogs, videos, and presentations
 
-- [Work IQ: Production-ready intelligence for every agent](https://devblogs.microsoft.com/microsoft365dev/work-iq-production-ready-intelligence-for-every-agent/) - Microsoft 365 Developer Blog, June 2026. The Work IQ API release, including MCP, governance, and billing.
+### Blog posts
+
+- [What's new in Work IQ at Ignite 2026: agents that get work done](https://techcommunity.microsoft.com/blog/microsoft_365blog/whats-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/4572219) - Microsoft 365 Blog, November 2026. Listen, SharePoint tools, business applications, memory, `WorkIQ.Read` and `WorkIQ.Act` permissions, and agent policies.
 - [Work IQ: SharePoint Tools](https://devblogs.microsoft.com/microsoft365dev/work-iq-sharepoint-mcp-tools/) - Microsoft 365 Developer Blog, November 2026. SharePoint tools for the Work IQ API.
+- [Work IQ: the new retrieve tool](https://devblogs.microsoft.com/microsoft365dev/work-iq-retrieve-october-2026/) - Microsoft 365 Developer Blog, October 2026. How the retrieve tool grounds agents in work content.
+- [Announcing the new Work IQ APIs](https://www.microsoft.com/en-us/copilot/blog/2026/06/02/announcing-the-new-work-iq-apis/) - Microsoft Copilot Blog, June 2026. Launch announcement for the Work IQ APIs.
+- [Work IQ: Production-ready intelligence for every agent](https://devblogs.microsoft.com/microsoft365dev/work-iq-production-ready-intelligence-for-every-agent/) - Microsoft 365 Developer Blog, June 2026. The Work IQ API release, including MCP, governance, and billing.
 - [Microsoft Ignite 2025: Copilot and agents built to power the Frontier Firm](https://www.microsoft.com/en-us/copilot/blog/2025/11/18/microsoft-ignite-2025-copilot-and-agents-built-to-power-the-frontier-firm/) - Microsoft Copilot Blog, November 2025. The announcement that introduced Work IQ.
+
+### Microsoft Ignite 2026 sessions
+
+Recordings are available on demand.
+
+- [What's new in Work IQ (BRK304)](https://ignite.microsoft.com/en-US/sessions/BRK304) - New capabilities, retrieval and grounding, and integration patterns for agents.
+- [Build personalized AI experiences with Work IQ (BRK302)](https://ignite.microsoft.com/en-US/sessions/BRK302) - Using Work IQ from declarative agents, Copilot Studio, GitHub Copilot, and third-party platforms.
+- [Work IQ governance and trust: Control the intelligence layer (BRK296)](https://ignite.microsoft.com/en-US/sessions/BRK296) - Data access, policy controls, consumption monitoring, and cost management for administrators.
+- [Give agents and people the business context to act with Work IQ (BRK299)](https://ignite.microsoft.com/en-US/sessions/BRK299) - Business Applications in Work IQ across CRM, ERP, and Microsoft 365.
+- [Work IQ: Powering Copilot for the Frontier Firm (BRK210)](https://ignite.microsoft.com/en-US/sessions/BRK210) - Overview of Work IQ in Microsoft Copilot and customer examples.
+- [Build AI-ready teams with Work IQ people and org context (THR853)](https://ignite.microsoft.com/en-US/sessions/THR853) - How people and organizational context in Work IQ personalizes Copilot.
+
+### Event news and video series
+
+- [Microsoft Ignite 2026 Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news/) - Official Ignite 2026 announcements. See the Microsoft IQ and Work IQ sections.
 - [The Microsoft IQ Series](https://www.youtube.com/playlist?list=PLcCa-RnyxkMM) - Microsoft Developer video series, including the Work IQ episodes.
 
 ## Microsoft IQ context
 
 - [Microsoft IQ documentation](https://learn.microsoft.com/microsoft-iq/) - The broader enterprise intelligence layer that Work IQ is part of.
+- [Introducing the new Microsoft IQ](https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/) - Microsoft Azure Blog, November 2026. Microsoft IQ's general availability, covering context management across Work IQ, Fabric IQ, Foundry IQ, and Web IQ, and business plugins.
 - [Learn how to use the four IQs](https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/learn-how-to-use-the-four-iqs-web-iq-work-iq-fabric-iq-foundry-iq/4542916) - Recap of a livestream series on grounding agents with Web IQ, Work IQ, Fabric IQ, and Foundry IQ using Python.
 
 ## Contributing
