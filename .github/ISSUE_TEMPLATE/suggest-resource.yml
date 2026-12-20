@@ -1,0 +1,84 @@
+name: Suggest a resource
+description: Propose a public Work IQ resource for the list.
+title: "Add: "
+labels: [resource-suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a resource. Only resources that are publicly accessible and specifically relevant to Microsoft Work IQ can be added.
+        Please don't include tenant data, secrets, private links, or information that isn't already publicly documented.
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Public URL
+      description: Link to the original source, not an aggregator or a shortened URL.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: One or two factual sentences about what it does or teaches.
+    validations:
+      required: true
+  - type: textarea
+    id: relevance
+    attributes:
+      label: Work IQ relevance
+      description: How does it use, extend, explain, or evaluate Work IQ?
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested section
+      options:
+        - Official documentation
+        - Work IQ CLI and MCP
+        - Getting started and tutorials
+        - Developer tools
+        - Agent skills and plugins
+        - Sample applications
+        - Evaluation, testing, and debugging
+        - Security and governance
+        - Blogs, videos, and presentations
+        - Microsoft IQ context
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: maintainer
+    attributes:
+      label: Who maintains it?
+      options:
+        - Microsoft
+        - Community
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: prerequisites
+    attributes:
+      label: Prerequisites
+      description: For example a Microsoft 365 Copilot license, preview access, usage-based billing, or administrator consent.
+  - type: textarea
+    id: affiliation
+    attributes:
+      label: Affiliation
+      description: If you're the author or are otherwise affiliated with the resource, say so here. Self-submissions are welcome.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The link is publicly accessible without signing in to an organization.
+          required: true
+        - label: The resource is not already listed.
+          required: true
