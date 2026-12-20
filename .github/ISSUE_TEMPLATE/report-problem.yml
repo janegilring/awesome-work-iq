@@ -1,0 +1,32 @@
+name: Report a problem with an entry
+description: Report a broken link, an outdated description, or a resource that no longer fits.
+title: "Fix: "
+labels: [maintenance]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Affected entry
+      description: Name or URL of the entry in README.md.
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Problem
+      options:
+        - Broken or redirected link
+        - Outdated or inaccurate description
+        - Project archived or unmaintained
+        - Duplicate entry
+        - Out of scope
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What's wrong, and a public source that shows the correct information if you have one.
+    validations:
+      required: true
