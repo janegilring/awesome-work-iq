@@ -123,6 +123,7 @@ Using Work IQ requires a Microsoft 365 tenant where it has been enabled, includi
 
 ### Blog posts
 
+- [GitHub Copilot meets Microsoft IQ!](https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/) - Microsoft 365 Developer Blog, December 2026. Using the Work IQ plugin and remote MCP server in GitHub Copilot, with a demo that builds an app from requirements shared in Teams.
 - [What's new in Work IQ at Ignite 2026: agents that get work done](https://techcommunity.microsoft.com/blog/microsoft_365blog/whats-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/4572219) - Microsoft 365 Blog, November 2026. Listen, SharePoint tools, business applications, memory, `WorkIQ.Read` and `WorkIQ.Act` permissions, and agent policies.
 - [Work IQ: SharePoint Tools](https://devblogs.microsoft.com/microsoft365dev/work-iq-sharepoint-mcp-tools/) - Microsoft 365 Developer Blog, November 2026. SharePoint tools for the Work IQ API.
 - [Work IQ: the new retrieve tool](https://devblogs.microsoft.com/microsoft365dev/work-iq-retrieve-october-2026/) - Microsoft 365 Developer Blog, October 2026. How the retrieve tool grounds agents in work content.
